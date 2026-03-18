@@ -3,142 +3,123 @@
 ![E-Commerce Sales Analysis Dashboard](https://github.com/user-attachments/assets/80a58a5c-0add-4de2-92f1-9cf41e7e0542)
 
 
-## Business Context
+# 🛍️ E-Commerce Sales Analysis Dashboard
 
-### What This Dashboard Is About  
-This dashboard provides a **high-level performance overview** of an e-commerce business. It tracks sales, profit, orders, quantity, growth trends, category performance, regional performance, and top-selling products. It is designed for leadership and business teams to quickly understand how the business is performing and where to focus next.
+> **Role:** Data Analyst | **Tools:** Power BI · DAX · Power Query | **Domain:** E-Commerce · Retail Analytics
 
-### What Business Problem It Solves  
-- Lack of visibility into overall sales and profit performance  
-- Difficulty identifying **which categories and regions drive revenue**  
-- No clear way to track **growth trends over time**  
+---
+
+## 📌 Project Overview
+
+Built an executive-level Power BI dashboard for an e-commerce business to provide complete visibility into sales performance, profit trends, category analysis, and regional distribution. The dashboard enables leadership to make faster, data-driven decisions by centralizing all critical business metrics into a single interactive view.
+
+---
+
+## 🎯 Business Problem
+
+The business lacked a centralized analytics solution to answer key questions:
+
+- No visibility into **overall sales and profit performance**
+- Difficulty identifying which **categories and regions** drive revenue
+- No clear way to **track growth trends** over time
 - Challenges in spotting **high-performing vs low-performing products**
 
-This dashboard centralizes all critical metrics into one view for **faster, data-driven decisions**.
+---
+
+## 📊 Key KPIs Delivered
+
+| Metric | Value |
+|---|---|
+| Total Sales | $484,247 |
+| Total Profit | $49,544 |
+| Total Quantity Sold | 7,581 |
+| Total Orders | 1,993 |
+| Profit Margin | 10.23% |
+| YoY Sales Growth | +20.62% |
+| YoY Profit Growth | +14.41% |
+| YoY Quantity Growth | +27.45% |
+| YoY Orders Growth | +21.64% |
 
 ---
 
-##  KPIs Summary
+## 🔍 Key Findings
 
-### Key KPIs Displayed
-
-- **Total Sales:** $484,247  
-  → Shows overall revenue generated  
-
-- **Total Profit:** $49,544  
-  → Indicates how much the business actually earns after costs  
-
-- **Total Quantity Sold:** 7,581  
-  → Total number of items sold  
-
-- **Number of Orders:** 1,993  
-  → Total customer transactions  
-
-- **Profit Margin:** 10.23%  
-  → Profitability level of the business  
-
-- **YoY Growth:**  
-  - Sales: +20.62%  
-  - Profit: +14.41%  
-  - Quantity: +27.45%  
-  - Orders: +21.64%  
-  - Margin: Slight decline  
-
-### What These Numbers Indicate
-
-- The business is in a **healthy growth phase**  
-- Strong increases in **sales, orders, and quantity**  
-- Profit is growing but **slower than sales**, which suggests rising costs or discounting  
-- Profit margin is **stable but under pressure**, signaling the need for cost control
+- **Technology** is the most profitable category — top priority for marketing investment
+- **Phones and Chairs** are the highest revenue sub-categories by volume
+- **Central and West US regions** generate the highest revenue — ideal for expansion campaigns
+- **Profit growing slower than sales (+14.4% vs +20.6%)** — signals rising costs or discount pressure
+- **Furniture** contributes the least profit despite decent sales — pricing and sourcing review needed
+- Clear **seasonal peaks** detected — inventory and campaigns should align with high-sales months
 
 ---
 
-## Visual-Wise Insights
+## 💡 Business Recommendations
 
-### A) Sales & Profit Trend Chart  
-**What it shows:**  
-Monthly sales and profit over time  
-
-**Key Insight:**  
-Sales and profit are rising steadily with seasonal peaks  
-
-**Business Implication:**  
-The company can plan **marketing campaigns and inventory** around high-sales months to maximize revenue
-
----
-
-### B) Category-Wise Profit  
-**What it shows:**  
-Profit contribution by category (Furniture, Office Supplies, Technology)  
-
-**Key Insight:**  
-Technology is the most profitable category, followed by Office Supplies. Furniture contributes the least profit  
-
-**Business Implication:**  
-Marketing and product expansion should focus on **Technology**, while Furniture pricing and costs need review
+| Area | Recommendation |
+|---|---|
+| Product Strategy | Increase marketing spend on Technology and Phones |
+| Cost Control | Review pricing and supplier costs for Furniture category |
+| Regional Growth | Launch targeted campaigns for Central and West regions |
+| Margin Protection | Reduce discounting on low-margin products |
+| Revenue Growth | Bundle top products to increase Average Order Value |
+| Planning | Improve demand forecasting for peak sales months |
 
 ---
 
-### C) Category-Wise Sales Share (%)  
-**What it shows:**  
-Sales distribution across categories  
+## 🛠️ Technical Approach
 
-**Key Insight:**  
-Sales are relatively balanced, but profit is not evenly distributed  
+### Power BI
+- **Star schema** data model for optimized query performance
+- **DAX measures** for KPIs, YoY growth calculations, and profit margin
+- **Category-wise profit** breakdown using donut and bar charts
+- **US regional map visual** for geographic sales distribution
+- **Top 10 sub-categories** ranked by revenue
+- **Interactive slicers** for category, region, and time period filtering
+- **Executive summary page** designed for stakeholder presentation
 
-**Business Implication:**  
-Some categories generate **high revenue but low profit**, which requires pricing and sourcing optimization
-
----
-
-### D) Sales by State (Map)  
-**What it shows:**  
-Geographical sales distribution across the US  
-
-**Key Insight:**  
-Central and West regions generate the highest revenue  
-
-**Business Implication:**  
-Expansion efforts and regional promotions should focus on **high-performing states**
+### Data Processing
+- **Power Query** for data cleaning, transformation, and ETL
+- Handling of null values, data type standardization, and column normalization
+- Date table creation for accurate time-intelligence calculations
 
 ---
 
-### E) Top 10 Sub-Categories  
-**What it shows:**  
-Top-selling product types (Phones, Chairs, Machines, Storage, Tables)  
+## 📈 Dashboard Visuals
 
-**Key Insight:**  
-Phones and Chairs are the highest revenue sub-categories  
-
-**Business Implication:**  
-These products should receive **priority in inventory, ads, and bundling offers**
-
----
-
-##  Top 5 Key Insights
-
-- 📈 Sales grew by **20.6% YoY**, showing strong business momentum  
-- 💰 Technology is the **most profitable category**  
-- 🌍 Central and West regions contribute the highest revenue  
-- 🏆 Phones are the **top-selling product**  
-- ⚠ Profit growth is slower than sales growth, indicating **margin pressure**
+| Visual | Insight |
+|---|---|
+| Sales & Profit Trend | Monthly growth with seasonal peaks identified |
+| Category-Wise Profit | Technology leads, Furniture underperforms |
+| Category Sales Share | Balanced revenue but uneven profit distribution |
+| Sales by State (Map) | Central and West dominate US revenue |
+| Top 10 Sub-Categories | Phones and Chairs are top revenue drivers |
 
 ---
 
-##  Business Recommendations
-
-- Increase marketing spend on **Technology and Phones**  
-- Review pricing and supplier costs for **Furniture**  
-- Launch region-specific campaigns for **Central and West**  
-- Reduce discounting on low-margin products  
-- Bundle top products to increase **average order value**  
-- Improve forecasting for peak sales months
+## 📁 Repository Structure
+```
+📂 ECOMMERCE-SALES-ANALYSIS
+├── 📊 E-Commerce Dashboard.pbix    — Interactive Power BI dashboard
+├── 📄 Dataset.csv                  — Raw sales data
+├── 🖼️  Dashboard Preview.png        — Dashboard screenshot
+└── 📄 README.md                    — Project documentation
+```
 
 ---
 
-##  Stakeholder-Style Executive Summary
+## 📸 Dashboard Preview
 
-This dashboard shows that the business is performing well with strong year-over-year growth in sales, orders, and product volume. Revenue has crossed $484K, and profit stands at nearly $50K, reflecting a healthy but competitive market position. Technology products are the top profit drivers, while Phones and Chairs dominate product sales. Regionally, the Central and West zones generate the most revenue.
+![E-Commerce Sales Dashboard](ECOMMERCE%20SALES%20ANALYSIS.jpg)
 
-However, profit growth is not keeping pace with sales growth, which signals rising costs or pricing pressure. To sustain long-term growth, the company should focus on high-margin categories, optimize low-profit segments like Furniture, and invest more in top-performing regions. These actions can help improve profitability while maintaining sales momentum.
+---
 
+## 👤 About
+
+**Khurram Naveed** — Data Analyst specializing in Power BI, SQL, and business intelligence.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurramnaveed3233)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/Khurramnaveed3233)
+
+---
+
+> 💼 *This project demonstrates Power BI dashboard development, DAX calculations, business insight storytelling, and executive-level data presentation skills.*
