@@ -1,9 +1,15 @@
-# E-Commerce Sales Analysis Dashboard – Business Presentation
+# E-commerce sales · Dashboard review
+
+The dashboard image provides a static view of sales performance. Compare revenue and profit across product groups, then check whether high-volume categories also deliver strong margins.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [ECOMMERCE SALES ANALYSIS.jpg](./ECOMMERCE%20SALES%20ANALYSIS.jpg)
 
 ![E-Commerce Sales Analysis Dashboard](https://github.com/user-attachments/assets/80a58a5c-0add-4de2-92f1-9cf41e7e0542)
 
-
-# 🛍️ E-Commerce Sales Analysis Dashboard
 
 > **Role:** Data Analyst | **Tools:** Power BI · DAX · Power Query | **Domain:** E-Commerce · Retail Analytics
 
@@ -96,17 +102,6 @@ The business lacked a centralized analytics solution to answer key questions:
 
 ---
 
-## 📁 Repository Structure
-```
-📂 ECOMMERCE-SALES-ANALYSIS
-├── 📊 E-Commerce Dashboard.pbix    — Interactive Power BI dashboard
-├── 📄 Dataset.csv                  — Raw sales data
-├── 🖼️  Dashboard Preview.png        — Dashboard screenshot
-└── 📄 README.md                    — Project documentation
-```
-
----
-
 ## 📸 Dashboard Preview
 
 ![E-Commerce Sales Dashboard](ECOMMERCE%20SALES%20ANALYSIS.jpg)
@@ -117,8 +112,8 @@ The business lacked a centralized analytics solution to answer key questions:
 
 **Khurram Naveed** — Data Analyst specializing in Power BI, SQL, and business intelligence.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurramnaveed3233)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/Khurramnaveed3233)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/khurram-naveed-0083851aa)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black?logo=github)](https://github.com/khurraminsights)
 
 ---
 
